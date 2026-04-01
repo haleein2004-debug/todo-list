@@ -25,7 +25,6 @@
          -> 미작성 시 Vue 내부적으로 추가-->
       </div>
     </div>
-    <DeleteAll :todoList="state.todoList" />
   </div>
 </template>
 
@@ -34,7 +33,6 @@ import { reactive, onMounted } from 'vue';
 import InputTodo from './components/InputTodo.vue';
 import TodoList from './components/TodoList.vue';
 import InputAll from './components/InputAll.vue';
-import DeleteAll from './components/DeleteAll.vue';
 
 const ts = new Date().getTime();
 const state = reactive({ todoList: [] });
